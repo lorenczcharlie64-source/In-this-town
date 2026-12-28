@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "state": "ready",
+  "style": "block",
+  "seed": 0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "target_duration": 45,
+  "duration": 45.0,
+  "audio": null,
+  "timing": "estimated",
+  "provider": "script"
+}

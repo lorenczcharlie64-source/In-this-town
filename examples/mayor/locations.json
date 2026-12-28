@@ -1,0 +1,10 @@
+[
+  {
+    "id": "fair",
+    "name": "Buttercup Square",
+    "identity": "Buttercup Square, paper flowers on railings, empty bandstand, striped flags, festival day.",
+    "time_of_day": "festival day",
+    "seed": 0,
+    "reference_prompt": "Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Buttercup Square, paper flowers on railings, empty bandstand, striped flags, festival day. Empty set, full geography, vertical 9:16."
+  }
+]

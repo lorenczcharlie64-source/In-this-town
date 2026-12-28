@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "in-this-town-studio"
+version = "1.0.0"
+description = "Local-first vertical storytelling, direction, animation and delivery"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+render = ["numpy>=1.24", "Pillow>=10.1", "moderngl>=5.10"]
+test = ["pytest>=8", "PyYAML>=6", "jsonschema>=4.18"]
+
+[project.scripts]
+itt = "itt.cli:main"
+
+[tool.setuptools]
+packages = ["itt"]
+
+[tool.setuptools.package-data]
+itt = ["*.json", "*.glsl"]

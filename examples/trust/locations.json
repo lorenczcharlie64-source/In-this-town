@@ -1,0 +1,10 @@
+[
+  {
+    "id": "lunch",
+    "name": "Lunch courtyard",
+    "identity": "Lunch courtyard, cedar table over pale paving, terracotta school wall, noon.",
+    "time_of_day": "noon",
+    "seed": 0,
+    "reference_prompt": "Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Lunch courtyard, cedar table over pale paving, terracotta school wall, noon. Empty set, full geography, vertical 9:16."
+  }
+]

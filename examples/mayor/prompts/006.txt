@@ -1,0 +1,27 @@
+PROMPT
+Vertical 9:16, Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Buttercup Square, paper flowers on railings, empty bandstand, striped flags, festival day. Lea, child, compact block body, warm brown skin, dark brown bob hair, coral jacket, navy pants, cream shoes, teal backpack, round brown eyes, curious brows. Mayor, adult, tall block body, fair skin, silver short hair, navy jacket with gold buttons, navy pants, black shoes, red sash, arched brows, wide smile. Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale. Keep the lower quarter clear for captions.
+reaction shot, Soft ambient bounce at festival day, natural shadows, curious mood. Show a cutaway illustrating this detail — I could see their bus moving away on my map.
+
+NEGATIVE_PROMPT
+no lettering, logos, watermark, captions, unrelated props, stray characters, wardrobe changes, extra limbs or blurred faces
+
+ANIMATION
+reaction shot, Soft ambient bounce at festival day, natural shadows, curious mood. Show a cutaway illustrating this detail — I could see their bus moving away on my map. Camera — lock off, hold the blink. Play resolve. Anticipate, move, settle. Preserve weight, foot contact and eyelines.
+
+FRAMING
+reaction shot
+
+MOVEMENT
+lock off, hold the blink
+
+LIGHTING
+Soft ambient bounce at festival day, natural shadows, curious mood
+
+ACTION
+Show a cutaway illustrating this detail — I could see their bus moving away on my map.
+
+CONTINUITY
+Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale.
+
+TRANSITION
+cut

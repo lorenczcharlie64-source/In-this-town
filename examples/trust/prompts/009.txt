@@ -1,0 +1,27 @@
+PROMPT
+Vertical 9:16, Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Lunch courtyard, cedar table over pale paving, terracotta school wall, noon. Lea, child, compact block body, warm brown skin, dark brown bob hair, coral jacket, navy pants, cream shoes, teal backpack, round brown eyes, curious brows. Kit, child, compact block body, tan skin, black short hair, blue jacket, navy pants, cream shoes, rectangular glasses, oval eyes, soft smile. Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale. Keep the lower quarter clear for captions.
+wide shot, Soft ambient bounce at noon, natural shadows, curious mood. Kit points from the button to the clear air above him, then reaches for his orange.
+
+NEGATIVE_PROMPT
+no lettering, logos, watermark, captions, unrelated props, stray characters, wardrobe changes, extra limbs or blurred faces
+
+ANIMATION
+wide shot, Soft ambient bounce at noon, natural shadows, curious mood. Kit points from the button to the clear air above him, then reaches for his orange. Camera — crane back to connect the clues. Play recognition. Anticipate, move, settle. Preserve weight, foot contact and eyelines.
+
+FRAMING
+wide shot
+
+MOVEMENT
+crane back to connect the clues
+
+LIGHTING
+Soft ambient bounce at noon, natural shadows, curious mood
+
+ACTION
+Kit points from the button to the clear air above him, then reaches for his orange.
+
+CONTINUITY
+Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale.
+
+TRANSITION
+cut

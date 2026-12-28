@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "end": 4.0541,
+    "sfx": "wind"
+  },
+  {
+    "id": 2,
+    "start": 4.0541,
+    "end": 8.9189,
+    "sfx": "chime"
+  },
+  {
+    "id": 3,
+    "start": 8.9189,
+    "end": 10.5405,
+    "sfx": "silence"
+  },
+  {
+    "id": 4,
+    "start": 10.5405,
+    "end": 15.0,
+    "sfx": "silence"
+  },
+  {
+    "id": 5,
+    "start": 15.0,
+    "end": 17.8378,
+    "sfx": "paper"
+  },
+  {
+    "id": 6,
+    "start": 17.8378,
+    "end": 21.8919,
+    "sfx": "silence"
+  },
+  {
+    "id": 7,
+    "start": 21.8919,
+    "end": 26.3514,
+    "sfx": "silence"
+  },
+  {
+    "id": 8,
+    "start": 26.3514,
+    "end": 30.0,
+    "sfx": "footsteps"
+  },
+  {
+    "id": 9,
+    "start": 30.0,
+    "end": 33.2432,
+    "sfx": "footsteps"
+  },
+  {
+    "id": 10,
+    "start": 33.2432,
+    "end": 36.8919,
+    "sfx": "footsteps"
+  },
+  {
+    "id": 11,
+    "start": 36.8919,
+    "end": 40.1351,
+    "sfx": "reveal"
+  },
+  {
+    "id": 12,
+    "start": 40.1351,
+    "end": 45.0,
+    "sfx": "paper"
+  }
+]

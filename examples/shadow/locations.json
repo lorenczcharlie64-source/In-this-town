@@ -1,0 +1,10 @@
+[
+  {
+    "id": "house",
+    "name": "Maple Street",
+    "identity": "Maple Street, mint house with a yellow door across unbroken grass, maple trees, sunset. Living shadows are dark purple silhouettes with glowing gold eyes.",
+    "time_of_day": "sunset",
+    "seed": 0,
+    "reference_prompt": "Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Maple Street, mint house with a yellow door across unbroken grass, maple trees, sunset. Living shadows are dark purple silhouettes with glowing gold eyes. Empty set, full geography, vertical 9:16."
+  }
+]

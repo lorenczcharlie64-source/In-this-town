@@ -1,0 +1,27 @@
+PROMPT
+Vertical 9:16, Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Lunch courtyard, cedar table over pale paving, terracotta school wall, noon. Lea, child, compact block body, warm brown skin, dark brown bob hair, coral jacket, navy pants, cream shoes, teal backpack, round brown eyes, curious brows. Kit, child, compact block body, tan skin, black short hair, blue jacket, navy pants, cream shoes, rectangular glasses, oval eyes, soft smile. Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale. Keep the lower quarter clear for captions.
+tracking shot, Soft ambient bounce at noon, natural shadows, curious mood. Lea pushes a cracked gold trophy deeper into the open backpack by her foot.
+
+NEGATIVE_PROMPT
+no lettering, logos, watermark, captions, unrelated props, stray characters, wardrobe changes, extra limbs or blurred faces
+
+ANIMATION
+tracking shot, Soft ambient bounce at noon, natural shadows, curious mood. Lea pushes a cracked gold trophy deeper into the open backpack by her foot. Camera — glide left at walking speed. Play worry. Anticipate, move, settle. Preserve weight, foot contact and eyelines.
+
+FRAMING
+tracking shot
+
+MOVEMENT
+glide left at walking speed
+
+LIGHTING
+Soft ambient bounce at noon, natural shadows, curious mood
+
+ACTION
+Lea pushes a cracked gold trophy deeper into the open backpack by her foot.
+
+CONTINUITY
+Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale.
+
+TRANSITION
+cut

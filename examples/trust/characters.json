@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Lea",
+    "age_category": "child",
+    "skin_tone": "warm brown",
+    "hair_style": "bob",
+    "hair_color": "dark brown",
+    "clothing": "coral jacket, navy pants, cream shoes",
+    "accessories": "teal backpack",
+    "facial_features": "round brown eyes, curious brows",
+    "personality": "observant, quick to act",
+    "id": "lea",
+    "body_shape": "compact block body",
+    "identity": "Lea, child, compact block body, warm brown skin, dark brown bob hair, coral jacket, navy pants, cream shoes, teal backpack, round brown eyes, curious brows.",
+    "seed": 0,
+    "reference_prompt": "Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Lea, child, compact block body, warm brown skin, dark brown bob hair, coral jacket, navy pants, cream shoes, teal backpack, round brown eyes, curious brows. Neutral turntable, front, profile and back at equal scale.",
+    "negative_prompt": "no lettering, logos, watermark, captions, unrelated props, stray characters, wardrobe changes, extra limbs or blurred faces",
+    "allowed_expressions": [
+      "neutral",
+      "surprise",
+      "worry",
+      "determination",
+      "relief",
+      "joy"
+    ]
+  },
+  {
+    "name": "Kit",
+    "age_category": "child",
+    "skin_tone": "tan",
+    "hair_style": "short",
+    "hair_color": "black",
+    "clothing": "blue jacket, navy pants, cream shoes",
+    "accessories": "rectangular glasses",
+    "facial_features": "oval eyes, soft smile",
+    "personality": "quiet, wry",
+    "id": "kit",
+    "body_shape": "compact block body",
+    "identity": "Kit, child, compact block body, tan skin, black short hair, blue jacket, navy pants, cream shoes, rectangular glasses, oval eyes, soft smile.",
+    "seed": 2,
+    "reference_prompt": "Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Kit, child, compact block body, tan skin, black short hair, blue jacket, navy pants, cream shoes, rectangular glasses, oval eyes, soft smile. Neutral turntable, front, profile and back at equal scale.",
+    "negative_prompt": "no lettering, logos, watermark, captions, unrelated props, stray characters, wardrobe changes, extra limbs or blurred faces",
+    "allowed_expressions": [
+      "neutral",
+      "surprise",
+      "worry",
+      "determination",
+      "relief",
+      "joy"
+    ]
+  }
+]

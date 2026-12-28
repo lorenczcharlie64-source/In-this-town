@@ -1,0 +1,24 @@
+{
+  "title": "My One Sentence",
+  "titles": [
+    "My One Sentence",
+    "The Mayor Believed Me",
+    "A Parade Without a Sound",
+    "How I Lied Before Breakfast",
+    "One Nod Too Many"
+  ],
+  "topic": "In this town, you can only speak once a day. I accidentally used my one sentence to tell the mayor a lie.",
+  "narration": "In this town, you can only speak once a day. I accidentally used my one sentence to tell the mayor a lie. It happened before breakfast. She asked if the band was ready. I blurted out, “Absolutely!” Their bus was still two towns away. I could see their bus moving away on my map. She cut the ribbon. My little parade marched into total silence. I couldn't explain. So I stamped my foot. Twice. The mayor clapped back. Two stamps, one clap. By the corner, the whole street had joined in. At sunset the mayor handed me her medal. Turns out she'd cancelled the band yesterday. She was counting on us.",
+  "tone": "curious",
+  "style": "block",
+  "hooks": [
+    "I had one sentence to save our parade. I'd already used it.",
+    "I lied to the mayor. The whole town started clapping.",
+    "How do you take back a lie when you can't say another word?"
+  ],
+  "word_count": 111,
+  "estimated_duration": 44.4,
+  "wpm": 150,
+  "pronunciation": "Lea rhymes with Mia.",
+  "voice_direction": "Curious storyteller. Punch the first image. Give the reveal room."
+}

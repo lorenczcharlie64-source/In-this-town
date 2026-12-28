@@ -1,0 +1,4 @@
+interface:
+  display_name: "In This Town Studio"
+  short_description: "Write and animate original vertical town tales"
+  default_prompt: "Use $in-this-town-studio to make a 45-second story about a forgotten house."

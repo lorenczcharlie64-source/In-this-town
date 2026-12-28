@@ -1,0 +1,27 @@
+PROMPT
+Vertical 9:16, Stylized Block Town, beveled toy blocks, satin paint, soft occlusion. Maple Street, mint house with a yellow door across unbroken grass, maple trees, sunset. Living shadows are dark purple silhouettes with glowing gold eyes. Lea, child, compact block body, warm brown skin, dark brown bob hair, coral jacket, navy pants, cream shoes, teal backpack, round brown eyes, curious brows. Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale. Keep the lower quarter clear for captions.
+wide shot, Soft ambient bounce at sunset, natural shadows, curious mood. Two separate shadows touch hands at the doorstep. Lea watches from the left.
+
+NEGATIVE_PROMPT
+no lettering, logos, watermark, captions, unrelated props, stray characters, wardrobe changes, extra limbs or blurred faces
+
+ANIMATION
+wide shot, Soft ambient bounce at sunset, natural shadows, curious mood. Two separate shadows touch hands at the doorstep. Lea watches from the left. Camera — crane back to connect the clues. Play relief. Anticipate, move, settle. Preserve weight, foot contact and eyelines.
+
+FRAMING
+wide shot
+
+MOVEMENT
+crane back to connect the clues
+
+LIGHTING
+Soft ambient bounce at sunset, natural shadows, curious mood
+
+ACTION
+Two separate shadows touch hands at the doorstep. Lea watches from the left.
+
+CONTINUITY
+Lea screen left, guest right when present. Keep wardrobe, light direction and prop scale.
+
+TRANSITION
+cut

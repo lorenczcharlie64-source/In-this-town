@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "end": 4.5,
+    "sfx": "bell"
+  },
+  {
+    "id": 2,
+    "start": 4.5,
+    "end": 8.1818,
+    "sfx": "chime"
+  },
+  {
+    "id": 3,
+    "start": 8.1818,
+    "end": 10.2273,
+    "sfx": "silence"
+  },
+  {
+    "id": 4,
+    "start": 10.2273,
+    "end": 13.9091,
+    "sfx": "silence"
+  },
+  {
+    "id": 5,
+    "start": 13.9091,
+    "end": 17.1818,
+    "sfx": "silence"
+  },
+  {
+    "id": 6,
+    "start": 17.1818,
+    "end": 19.2273,
+    "sfx": "wind"
+  },
+  {
+    "id": 7,
+    "start": 19.2273,
+    "end": 22.9091,
+    "sfx": "chime"
+  },
+  {
+    "id": 8,
+    "start": 22.9091,
+    "end": 25.7727,
+    "sfx": "silence"
+  },
+  {
+    "id": 9,
+    "start": 25.7727,
+    "end": 29.4545,
+    "sfx": "reveal"
+  },
+  {
+    "id": 10,
+    "start": 29.4545,
+    "end": 33.9545,
+    "sfx": "silence"
+  },
+  {
+    "id": 11,
+    "start": 33.9545,
+    "end": 38.4545,
+    "sfx": "chime"
+  },
+  {
+    "id": 12,
+    "start": 38.4545,
+    "end": 41.3182,
+    "sfx": "silence"
+  },
+  {
+    "id": 13,
+    "start": 41.3182,
+    "end": 45.0,
+    "sfx": "chime"
+  }
+]
